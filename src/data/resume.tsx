@@ -99,7 +99,7 @@ export const DATA = {
       start: "Sep 2023",
       end: "Feb 2024",
       description:
-        "- Re-designed the indexes of the vehicle-record tables in a MySQL master-slave setup, cutting query latency from 1.2 s to 0.4 s.\n- Designed data-integrity rules (VIN format, timestamp continuity) that resolved 50+ sensor-data misalignments per month.\n- Built Spark SQL batch jobs that standardised 10+ vehicle signal types into Parquet datasets for the algorithm team.",
+        "Worked on the pipelines and data-quality checks behind the company's truck sensor data, getting it ready for analytics and fault-prediction models.",
     },
     {
       company: "Dongfeng Huashen (Dongfeng Motor Group)",
@@ -111,7 +111,7 @@ export const DATA = {
       start: "Feb 2023",
       end: "Sep 2023",
       description:
-        "- Built an XGBoost classifier on sensor and fault data to predict the risk of critical fault codes (73% accuracy).\n- Developed a Power BI vehicle-performance dashboard (fault heatmap, driving-behaviour radar) that helped R&D find high-failure components; 200+ visits per day.\n- Automated daily and weekly driving reports that flag abnormal fluctuations, saving 15 hours of manual analysis per week.",
+        "Built the Power BI fault dashboard and automated reports the R&D team used every day, and contributed to an XGBoost model that predicts critical truck faults.",
     },
   ],
   education: [
