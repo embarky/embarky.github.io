@@ -78,6 +78,12 @@ When I am not at a keyboard, I tend to show up somewhere random in the world.",
         icon: Icons.github,
         navbar: true,
       },
+      LinkedIn: {
+        name: "LinkedIn",
+        url: "https://www.linkedin.com/in/hangyang-embarky/",
+        icon: Icons.linkedin,
+        navbar: true,
+      },
       email: {
         name: "Email",
         url: "mailto:hang.yang@unil.ch",
