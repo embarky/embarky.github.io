@@ -1,6 +1,7 @@
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
 import Markdown from "react-markdown";
+import { mdComponents } from "@/components/md-components";
 
 export default function ContactSection() {
   return (
@@ -24,7 +25,7 @@ export default function ContactSection() {
           {DATA.sections.contact.heading}
         </h2>
         <div className="mx-auto max-w-lg text-muted-foreground text-balance [&_a]:underline [&_a]:underline-offset-4 [&_a]:text-foreground">
-          <Markdown>{DATA.sections.contact.text}</Markdown>
+          <Markdown components={mdComponents}>{DATA.sections.contact.text}</Markdown>
         </div>
       </div>
     </div>

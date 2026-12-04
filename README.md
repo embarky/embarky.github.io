@@ -15,7 +15,7 @@ Almost everything lives in one file, `src/data/resume.tsx`:
 - `contact.social`: links shown in the bottom dock
 
 Site settings, colours and font size are in `src/data/config.ts`. Project images go in `public/projects/`.
-Blog posts go in `src/content/blog/*.mdx`; add a navbar entry in `resume.tsx` when the first post is published.
+The blog pages are switched off for now. To bring them back, restore `src/pages/blog/` from git history, add posts to `src/content/blog/*.mdx` and a navbar entry in `resume.tsx`.
 
 ## Run locally
 
