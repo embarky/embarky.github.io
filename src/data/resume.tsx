@@ -30,7 +30,7 @@ export const DATA = {
     },
     hackathons: {
       order: 6,
-      enabled: true,
+      enabled: false,
       label: "Earlier work",
       heading: "Before the MSc",
       text: "Projects from my bachelor's years in China, most of them recognised in national competitions.",
