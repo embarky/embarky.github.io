@@ -3,7 +3,6 @@ import { House } from "lucide-react";
 import { Python } from "@/components/ui/svgs/python";
 import { Java } from "@/components/ui/svgs/java";
 import { Docker } from "@/components/ui/svgs/docker";
-import { Postgresql } from "@/components/ui/svgs/postgresql";
 
 export const DATA = {
   name: "Hang Yang",
@@ -12,9 +11,9 @@ export const DATA = {
   location: "Lausanne, Switzerland",
   locationLink: "https://www.google.com/maps/place/lausanne",
   description:
-    "MSc student in Information Systems at HEC Lausanne. I like working with data and building things where business and technology meet.",
+    "Information Systems student at HEC Lausanne. Data, systems and the things in between.",
   summary:
-    "I study [Information Systems and Digital Innovation](/#education) at HEC Lausanne, after a bachelor's in Data Science and Big Data Technology in China.\n\nBefore Lausanne I spent [a year at Dongfeng Huashen](/#work), a commercial-vehicle maker in the Dongfeng Motor Group, working with truck sensor and fault data: predicting faults with XGBoost, building Power BI dashboards for the R&D team, and making the data pipelines faster and more reliable.\n\nThese days I enjoy [building small systems end to end](/#projects): an ERP integration for Odoo, an air-quality assistant that talks, and a car rental platform in Jakarta EE.",
+    "I like messy, real-world data and the moment it turns into something people actually use. It started with truck sensors on the factory side, and these days it's ERP systems, cloud pipelines and the occasional gadget that talks back.\n\nOccasionally spotted in random corners of the world.",
   avatarUrl: "https://github.com/embarky.png",
   ogImage: "/og_image.png",
   sections: {
@@ -27,14 +26,14 @@ export const DATA = {
       enabled: true,
       label: "Projects",
       heading: "Selected work",
-      text: "MSc projects at UNIL. Each one runs locally with a single docker compose command, with tests and CI on GitHub.",
+      text: "Things I built during my MSc at UNIL, each with tests, CI and a one-command Docker setup.",
     },
     hackathons: {
       order: 6,
       enabled: true,
-      label: "Earlier projects",
-      heading: "Competitions & awards",
-      text: "Projects from my bachelor's years, most of them recognised in national competitions.",
+      label: "Earlier work",
+      heading: "Before the MSc",
+      text: "Projects from my bachelor's years in China, most of them recognised in national competitions.",
     },
     photos: {
       order: 7,
@@ -53,18 +52,15 @@ export const DATA = {
   skills: [
     { name: "Python", icon: Python },
     { name: "SQL" },
-    { name: "Java (Jakarta EE)", icon: Java },
-    { name: "pandas" },
-    { name: "scikit-learn" },
-    { name: "XGBoost / LightGBM" },
+    { name: "LLM APIs" },
+    { name: "Machine learning (XGBoost, scikit-learn)" },
     { name: "Spark SQL" },
-    { name: "Power BI" },
     { name: "Google Cloud (BigQuery)" },
-    { name: "Docker", icon: Docker },
     { name: "FastAPI / Flask" },
-    { name: "MySQL / PostgreSQL", icon: Postgresql },
+    { name: "Docker", icon: Docker },
     { name: "Odoo ERP" },
-    { name: "OpenCV / YOLOv5" },
+    { name: "Power BI" },
+    { name: "Java (Jakarta EE)", icon: Java },
   ],
   navbar: [{ href: "/", icon: House, label: "Home" }],
   contact: {
