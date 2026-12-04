@@ -111,7 +111,7 @@ export const DATA = {
       start: "Feb 2023",
       end: "Sep 2023",
       description:
-        "Built the Power BI fault dashboard and automated reports the R&D team used every day, and contributed to an XGBoost model that predicts critical truck faults.",
+        "Built the Power BI fault dashboard used by the R&D team and automated reports for the technical teams, and contributed to an XGBoost model that predicts critical truck faults.",
     },
   ],
   education: [
