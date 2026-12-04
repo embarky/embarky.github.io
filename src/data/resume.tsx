@@ -46,7 +46,7 @@ export const DATA = {
       enabled: true,
       label: "Contact",
       heading: "Get in Touch",
-      text: "Say hi at [hang.yang@unil.ch](mailto:hang.yang@unil.ch), or find my code on [GitHub](https://github.com/embarky).",
+      text: "Say hi at [hangyangch@gmail.com](mailto:hangyangch@gmail.com). I'm also on [LinkedIn](https://www.linkedin.com/in/hangyang-embarky/) and [GitHub](https://github.com/embarky).",
     },
   },
   photos: [],
@@ -68,7 +68,7 @@ export const DATA = {
   ],
   navbar: [{ href: "/", icon: House, label: "Home" }],
   contact: {
-    email: "hang.yang@unil.ch",
+    email: "hangyangch@gmail.com",
     tel: "",
     social: {
       GitHub: {
@@ -85,7 +85,7 @@ export const DATA = {
       },
       email: {
         name: "Email",
-        url: "mailto:hang.yang@unil.ch",
+        url: "mailto:hangyangch@gmail.com",
         icon: Icons.email,
         navbar: true,
       },
