@@ -11,9 +11,9 @@ export const DATA = {
   location: "Lausanne, Switzerland",
   locationLink: "https://www.google.com/maps/place/lausanne",
   description:
-    "Information Systems student at HEC Lausanne. Data, systems and the things in between.",
+    "MSc student in Information Systems at HEC Lausanne. Data, AI and the systems in between.",
   summary:
-    "I like messy, real-world data and the moment it turns into something people actually use. It started with truck sensors on the factory side, and these days it's ERP systems, cloud pipelines and the occasional gadget that talks back.\n\nOccasionally spotted in random corners of the world.",
+    "I like messy, real-world data: making it trustworthy, and turning it into something people actually use. It started with truck sensors on the factory side, and these days it's ERP systems, cloud pipelines and the occasional gadget that talks back.\n\nOccasionally spotted in random corners of the world.",
   avatarUrl: "https://github.com/embarky.png",
   ogImage: "/og_image.png",
   sections: {
