@@ -14,7 +14,7 @@ export const DATA = {
     "MSc student in Information Systems at HEC Lausanne. Data, AI and the systems in between.",
   summary:
     "I like messy, real-world data: making it trustworthy, and turning it into something people actually use. It started with truck sensors on the factory side, and these days it's ERP systems, cloud pipelines and the occasional gadget that talks back.\n\nOccasionally spotted in random corners of the world.",
-  avatarUrl: "https://github.com/embarky.png",
+  avatarUrl: "/avatar.webp",
   ogImage: "/og_image.png",
   sections: {
     about: { order: 1, enabled: true, heading: "About" },
